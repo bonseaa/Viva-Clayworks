@@ -1,1 +1,369 @@
-/* TYPE STYLES */
+/* --- TYPE STYLES --- */
+
+body {
+	font-family: "Lexend", sans-serif;
+  color: #53444B; /* Grey */
+}
+
+h1 {
+  font-family: "Young Serif", serif;
+  color: #7D3527; /* Rust Red */
+  font-size: 76px;
+  font-synthesis: none;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+.h1 {
+  font-family: "Young Serif", serif;
+  color: #7D3527; /* Rust Red */
+  font-size: 76px;
+  font-synthesis: none;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+h2 {
+  font-family: "Young Serif", serif;
+  color: #7D3527; /* Rust Red */
+  font-size: 64px;
+  font-synthesis: none;
+  margin-bottom: 0.5em;
+  margin-top: 0.75em;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+.h2 {
+  font-family: "Young Serif", serif;
+  color: #7D3527; /* Rust Red */
+  font-size: 64px;
+  font-synthesis: none;
+  margin-bottom: 0.5em;
+  margin-top: 0.75em;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+h3 {
+  font-family: "Lexend", sans-serif;
+  color: #7D3527; /* Rust Red */
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25em;
+  margin-top: 0.5em;
+}
+
+.h3 {
+  font-family: "Lexend", sans-serif;
+  color: #7D3527; /* Rust Red */
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25em;
+  margin-top: 0.5em;
+}
+
+h4 {
+  font-family: "Lexend", sans-serif;
+  color: #7D3527; /* Rust Red */
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25em;
+  margin-top: 0.5em;
+}
+
+.h4 {
+  font-family: "Lexend", sans-serif;
+  color: #7D3527; /* Rust Red */
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5em;
+  margin-top: 0.75em;
+}
+
+p {
+  font-family: "Lexend", sans-serif;
+  color: #53444B; /* Grey */
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75em;
+  margin-top: 0em;
+}
+
+.paragraph-divider {
+  font-family: "Young Serif", serif;
+  color: #FFFFFF; /* White */
+  font-size:48px;
+  margin-bottom: 0em;
+  margin-top: 0em;
+}
+
+.paragraph-lg {
+  font-size: 20px;
+}
+
+.paragraph-sm {
+  font-size: 14px;
+  color: #FFFFFF; /* WHITE */
+}
+
+.font-bold {
+  font-weight: 600;
+}
+
+.font-light {
+  font-weight: 300;
+}
+
+/* --- BUTTON AND LINK STYLES --- */
+
+.button {
+  padding: 12px 20px;
+  font-family: "Lexend", sans-serif;
+  color:#FFFFFF; /* White*/
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-block;
+  border: none;
+  border-radius: 6px;
+}
+
+.button-gold {
+  background-color: #DFA84E; /* GOLD */
+}
+
+.button-gold:hover {
+  background-color: #E6C27A; /* LIGHT GOLD */
+  transition: ease 200ms;
+}
+
+.button-green {
+  background-color: #5B5B43; /* HUNTER GREEN */
+}
+
+.button-orange {
+  background-color: #965632; /* RUST ORANGE */
+}
+
+/* NOTE: -------- ADD HOVER FOR GREEN AND ORANGE BUTTONS ---------- */
+
+/* --- FORMS/NEWSLETTER --- */
+
+.input {
+  border: 4px #CBD2E0;
+  border-radius: 6px;
+  height: 2em;
+  display: block;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.input:hover {
+  border: 4px #965632; /* RUST ORANGE */
+}
+
+.newsletter-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr auto;
+  gap: 16px;
+  align-items: end;
+  color: #FFFFFF; /* WHITE */
+}
+
+.newsletter-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- GLOBAL STYLES --- */
+
+.page-wrapper {
+  overflow: hidden;
+}
+
+/* --- CARDS --- */
+
+.card-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-text {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.card-img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.card-img-wrap-1 {
+  aspect-ratio: 10/13;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 1000px 1000px 0px 0px;
+}
+
+/* --- IMAGES ---*/
+
+.u-img-display {
+  width: 100%;
+  display: block;
+}
+
+.u-img-cover {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+/* UTILITIES */
+
+.u-text-center {
+  text-align: center;
+}
+
+.u-text-white {
+  color: #FFFFFF; /* WHITE */
+}
+
+.u-list-none {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* BACKGROUNDS */
+
+.background-beige {
+  background-color: #FAF6DD;
+}
+
+.background-green {
+  background-color: #5B5B43;
+}
+
+.background-rose {
+  background-color: #E4C7B9;
+}
+
+.background-red {
+  background-color: #7D3527;
+}
+
+/* --- NAV --- */
+
+.nav {
+  background-color: #965632; /* ORANGE */
+  padding: 32px 0px;
+}
+
+.nav-menu {
+  list-style-type: none;
+  padding: 0;
+  font-family: "Lexend", sans-serif;
+  font-size: 20px;
+  width: 100%;
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: center;
+  color: #FFFFFF; /* WHITE */
+}
+
+.nav-menu a {
+  color: #FFFFFF; /* WHITE */
+  text-decoration: none;
+}
+
+/* --- FOOTER --- */
+
+footer {
+  background-color: #7D3527; /* RED */
+  color: #FFFFFF; /* WHITE */
+  padding: 96px 84px;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.get-in-touch-wrap {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 16px;
+  color: #FFFFFF; /* WHITE */
+}
+
+.copyright-wrap {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 16px;
+  padding-top: 40px;
+}
+
+.hamburger {
+  display: none;
+  width: 32px;
+}
+
+.footer-mobile {
+  display: none;
+}
+
+/* --- SINGLE STYLES --- */
+
+/* --- SCROLL TO TOP --- */
+.scroll-top {
+  display: none;
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 10;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 999px;
+}
+
+.scroll-top.is-visible {
+  display: block;
+}
+
+.scroll-top img {
+  display: block;
+  width: 51px;
+}
+
+.scroll-top:hover,
+.scroll-top:focus-visible {
+  animation: flash 0.5s;
+}
+
+@keyframes flash {
+  50% { opacity: 0.4; }
+}
+
+/* --- MOBILE --- */
