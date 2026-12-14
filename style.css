@@ -481,11 +481,11 @@ footer {
   }
 
   h3 {
-    font-size: 28px;
+    font-size: 32px;
   }
 
   .h3 {
-    font-size: 28px;
+    font-size: 32px;
   }
 
   h4 {
@@ -548,40 +548,8 @@ footer {
     padding-bottom: 24px;
   }
 
-
-
-
-
-  .about-image {
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-  }
-
-  .map {
-    aspect-ratio: 3 / 4;
-    object-fit: cover;
-  }
-
-  .card-img-wrap-1 {
-    margin-top: 40px;
-  }
-
-  .card-img-wrap-2 {
-    margin-top: 40px;
-  }
-
   .card-wrap {
     margin-bottom: 40px;
-  }
-
-  .u-headings-margin {
-    margin-bottom: 16px;
-    margin-top: 16px;
-  }
-
-  .u-p-sm-footer {
-    padding-top: 40px;
-    padding-bottom: 40px;
   }
 
 }
